@@ -1,0 +1,27 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# IDE/editor configs
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Generated debug log
+app_debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
